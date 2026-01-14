@@ -1,0 +1,29 @@
+[12-Jan-2026 02:30:55 UTC] PHP Fatal error:  Uncaught Illuminate\Contracts\Container\BindingResolutionException: Target [Illuminate\Contracts\Debug\ExceptionHandler] is not instantiable. in C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php:1415
+Stack trace:
+#0 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php(1131): Illuminate\Container\Container->notInstantiable('Illuminate\\Cont...')
+#1 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php(933): Illuminate\Container\Container->build('Illuminate\\Cont...')
+#2 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Application.php(1078): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#3 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php(864): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#4 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Application.php(1058): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#5 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(291): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#6 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(210): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#7 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(192): Illuminate\Foundation\Bootstrap\HandleExceptions->renderForConsole(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#8 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#9 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#10 {main}
+  thrown in C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php on line 1415
+[12-Jan-2026 02:30:55 UTC] PHP Fatal error:  Uncaught Illuminate\Contracts\Container\BindingResolutionException: Target [Illuminate\Contracts\Debug\ExceptionHandler] is not instantiable. in C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php:1415
+Stack trace:
+#0 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php(1131): Illuminate\Container\Container->notInstantiable('Illuminate\\Cont...')
+#1 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php(933): Illuminate\Container\Container->build('Illuminate\\Cont...')
+#2 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Application.php(1078): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#3 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php(864): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#4 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Application.php(1058): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#5 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(291): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#6 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(210): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#7 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(192): Illuminate\Foundation\Bootstrap\HandleExceptions->renderForConsole(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#8 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(234): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#9 C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleShutdown()
+#10 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#11 {main}
+  thrown in C:\laragon\www\web-base\vendor\laravel\framework\src\Illuminate\Container\Container.php on line 1415
